@@ -17,3 +17,13 @@
   type: workshop
   links:
     pdf: /kim_swarm.pdf
+
+- id: kim2026-aiv-conformity
+  title: "Examination of Conformity Mechanisms in Multi-Agent Systems"
+  authors:
+    - Paul Kim
+  venue: AI Digest
+  date: 2026-12-01
+  type: other
+  links:
+    pdf: /aiv_grant.pdf
